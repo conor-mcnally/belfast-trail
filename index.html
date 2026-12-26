@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belfast Trail: a puzzle walk around Belfast</title>
+  <meta name="description" content="A puzzle walk around Belfast, played on your phones. Get a code, gather your team and solve clues hidden in the streets. Opening soon.">
+  <meta name="theme-color" content="#13283D">
+  <meta property="og:title" content="Belfast Trail">
+  <meta property="og:description" content="A puzzle walk around Belfast, played on your phones. Opening soon.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="./" aria-label="Belfast Trail home">
+        <span class="rivets" aria-hidden="true"><i class="done"></i><i class="now"></i><i></i><i></i></span>
+        Belfast Trail
+      </a>
+      <p class="status">Opening soon</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>A puzzle walk around Belfast, played on your phones.</h1>
+          <p class="lede">Get a code, gather your team and follow a story through the city. Every answer is somewhere in the streets: a date carved in stone, a name on a wall, the way a statue faces.</p>
+          <div class="hero-actions">
+            <a class="button" href="#try">Try a sample puzzle</a>
+            <a class="text-link" href="#how">How it works</a>
+          </div>
+        </div>
+        <figure class="phone hero-phone">
+          <img src="img/screen-puzzle.png" width="360" height="740" alt="The game on a phone: stop 2 of 8 at Linen Hall Library, with a question, an answer box, three chances and a hint button.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <ol class="steps">
+          <li>
+            <h3>Get a code</h3>
+            <p>One code covers your group. Everyone opens the link on their own phone, with nothing to install.</p>
+          </li>
+          <li>
+            <h3>Meet at the start</h3>
+            <p>Each trail begins at a landmark. The first one starts at the gates of City Hall.</p>
+          </li>
+          <li>
+            <h3>Walk, look and solve</h3>
+            <p>Directions take you from stop to stop. The answer to each puzzle is in front of you, if you look properly.</p>
+          </li>
+          <li>
+            <h3>Finish together</h3>
+            <p>See your stars and times for every stop, take a team photo and share your result.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="try" id="try" aria-labelledby="try-title">
+      <div class="wrap try-grid">
+        <div class="try-intro">
+          <h2 id="try-title">Try one here</h2>
+          <p>On a trail you'd be standing in front of the real thing. This plaque is made up for the sample, so everything you need is on this page.</p>
+          <p>Find each letter on the plaque, in the order the clues give them. Count letters only: skip spaces and punctuation.</p>
+        </div>
+
+        <div class="puzzle" data-puzzle>
+          <figure class="plaque" aria-labelledby="plaque-caption">
+            <ol class="plaque-lines" data-plaque>
+              <li>This stone was laid</li>
+              <li>in honour of the riveters,</li>
+              <li>platers and crane men</li>
+              <li>of Queen's Island</li>
+              <li>who built the ships</li>
+            </ol>
+            <figcaption id="plaque-caption" class="visually-hidden">A sample plaque with five numbered lines.</figcaption>
+          </figure>
+
+          <div class="puzzle-body">
+            <ol class="clues" data-clues aria-label="Clues"></ol>
+
+            <form class="answer" data-form autocomplete="off" novalidate>
+              <div class="answer-head">
+                <label id="answer-label" for="letter-1">Your answer</label>
+                <span class="chances" data-chances aria-live="polite"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span data-chances-text>3 chances</span></span>
+              </div>
+              <div class="boxes" data-boxes role="group" aria-labelledby="answer-label"></div>
+              <p class="feedback" data-feedback role="status" aria-live="polite"></p>
+              <div class="puzzle-actions">
+                <button class="button" type="submit" data-check>Check answer</button>
+                <button class="button button-outline" type="button" data-hint>Hint (3 left)</button>
+              </div>
+              <ol class="hints" data-hints aria-label="Hints you've opened"></ol>
+              <button class="text-link again" type="button" data-again hidden>Try it again</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <h2 id="inside-title">What's in a trail</h2>
+        <div class="screens">
+          <figure class="phone">
+            <img src="img/screen-area.jpg" width="360" height="740" loading="lazy" alt="The walking map for the Albert Clock, with a dashed circle to search inside and a dot showing where you are.">
+            <figcaption>Some stops give you an area to search, not a pin.</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="img/screen-bag.png" width="360" height="740" loading="lazy" alt="The bag, listing a ledger page, a note and an old photo the team has found.">
+            <figcaption>Things you find go in the team's bag.</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="img/screen-route.jpg" width="360" height="740" loading="lazy" alt="A map of the route so far, with numbered stops joined by a line and stars for each stop.">
+            <figcaption>The route view shows where you've been.</figcaption>
+          </figure>
+        </div>
+
+        <dl class="features">
+          <div>
+            <dt>Phones in step</dt>
+            <dd>When one of you solves a puzzle or opens a hint, every phone in the team moves on with you.</dd>
+          </div>
+          <div>
+            <dt>Nobody gets stuck</dt>
+            <dd>Each stop has three hints, and the third one is the answer. After three wrong answers we show you the answer and you carry on.</dd>
+          </div>
+          <div>
+            <dt>A bag of clues</dt>
+            <dd>Notes, documents and old photos turn up as you go, and later puzzles lean on them.</dd>
+          </div>
+          <div>
+            <dt>Search areas</dt>
+            <dd>Some stops give you a circle on the map instead of a pin. What you're looking for is somewhere inside it.</dd>
+          </div>
+          <div>
+            <dt>More than an answer box</dt>
+            <dd>Swipe open a lock by compass direction, pick a suspect from a line-up, decode a message that arrives while you walk. And there's a finale we won't spoil here.</dd>
+          </div>
+          <div>
+            <dt>Your own pace</dt>
+            <dd>There's no time limit. Stop for lunch and pick it up later, even on another day. A code lasts a year.</dd>
+          </div>
+          <div>
+            <dt>Stars at every stop</dt>
+            <dd>Each stop scores up to three stars. At the end you see your times, wrong answers and hints, stop by stop.</dd>
+          </div>
+          <div>
+            <dt>Photos for the team</dt>
+            <dd>Take team photos along the way. Only people with your code can see them, and we delete them 90 days after you finish.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="first" aria-labelledby="first-title">
+      <div class="wrap first-inner">
+        <div>
+          <h2 id="first-title">The first trail: Belfast city centre</h2>
+          <p>It starts at the gates of City Hall and winds through the streets and entries of the old town. About 2 km on foot, with 8 stops.</p>
+          <p>We're walking it now and checking every clue on the spot. Sales open once it's ready.</p>
+        </div>
+        <ul class="facts" aria-label="Trail facts">
+          <li><b>Start</b> City Hall gates</li>
+          <li><b>Distance</b> About 2 km</li>
+          <li><b>Stops</b> 8</li>
+          <li><b>Time limit</b> None</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title">Questions</h2>
+        <details>
+          <summary>Do we need to download an app?</summary>
+          <p>No. The game runs in your phone's web browser. Open the link, type your code and you're in.</p>
+        </details>
+        <details>
+          <summary>How many of us can play on one code?</summary>
+          <p>One code is for one group. Everyone can join on their own phone, or you can share one between you.</p>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <p>As long as you like. There's no clock running against you, and you can stop and come back later. Your code works for a year.</p>
+        </details>
+        <details>
+          <summary>What if we can't work something out?</summary>
+          <p>Ask for a hint. Each stop has three, and the last one gives you the answer. After three wrong answers we show you the answer and send you on to the next stop.</p>
+        </details>
+        <details>
+          <summary>Does it track where we walk?</summary>
+          <p>No. If you allow it, your phone uses your location to put a dot on your own map. It isn't sent to us.</p>
+        </details>
+        <details>
+          <summary>How much will it cost?</summary>
+          <p>It's one price per group, not per person. We'll publish the price when sales open.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p class="wordmark foot-mark"><span class="rivets" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i></span>Belfast Trail</p>
+      <p>Made in Belfast. The phone screens on this page are from the game's designs, and trail details may change before launch.</p>
+      <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Barlow typeface by the Barlow Project Authors, under the <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
+    </div>
+  </footer>
+
+  <script src="puzzle.js" defer></script>
+</body>
+</html>
